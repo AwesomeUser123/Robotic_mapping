@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+my_mapper/__init__.py
+my_mapper/robosim.py
+my_mapper.egg-info/PKG-INFO
+my_mapper.egg-info/SOURCES.txt
+my_mapper.egg-info/dependency_links.txt
+my_mapper.egg-info/entry_points.txt
+my_mapper.egg-info/requires.txt
+my_mapper.egg-info/top_level.txt
+my_mapper.egg-info/zip-safe
+resource/my_mapper

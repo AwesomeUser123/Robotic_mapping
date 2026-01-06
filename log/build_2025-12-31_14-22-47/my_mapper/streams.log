@@ -1,0 +1,17 @@
+[1.804s] Invoking command in '/home/long/ros2_ws/build/my_mapper': PYTHONPATH=/home/long/ros2_ws/build/my_mapper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/long/ros2_ws/install/my_mapper/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/long/ros2_ws/build/my_mapper/build --no-deps symlink_data
+[2.277s] running develop
+[2.562s] running egg_info
+[2.602s] writing my_mapper.egg-info/PKG-INFO
+[2.603s] writing dependency_links to my_mapper.egg-info/dependency_links.txt
+[2.603s] writing entry points to my_mapper.egg-info/entry_points.txt
+[2.603s] writing requirements to my_mapper.egg-info/requires.txt
+[2.604s] writing top-level names to my_mapper.egg-info/top_level.txt
+[2.676s] reading manifest file 'my_mapper.egg-info/SOURCES.txt'
+[2.678s] writing manifest file 'my_mapper.egg-info/SOURCES.txt'
+[2.713s] running build_ext
+[2.713s] Creating /home/long/ros2_ws/install/my_mapper/lib/python3.12/site-packages/my-mapper.egg-link (link to .)
+[2.713s] Installing robosim script to /home/long/ros2_ws/install/my_mapper/lib/my_mapper
+[2.713s] 
+[2.714s] Installed /home/long/ros2_ws/build/my_mapper
+[2.714s] running symlink_data
+[2.779s] Invoked command in '/home/long/ros2_ws/build/my_mapper' returned '0': PYTHONPATH=/home/long/ros2_ws/build/my_mapper/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/long/ros2_ws/install/my_mapper/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/long/ros2_ws/build/my_mapper/build --no-deps symlink_data

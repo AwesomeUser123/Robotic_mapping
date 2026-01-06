@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating my_mapper.egg-info
+writing my_mapper.egg-info/PKG-INFO
+writing dependency_links to my_mapper.egg-info/dependency_links.txt
+writing entry points to my_mapper.egg-info/entry_points.txt
+writing requirements to my_mapper.egg-info/requires.txt
+writing top-level names to my_mapper.egg-info/top_level.txt
+writing manifest file 'my_mapper.egg-info/SOURCES.txt'
+reading manifest file 'my_mapper.egg-info/SOURCES.txt'
+writing manifest file 'my_mapper.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/long/ros2_ws/install/my_mapper/lib/python3.12/site-packages/my-mapper.egg-link (link to .)
+Installing robosim script to /home/long/ros2_ws/install/my_mapper/lib/my_mapper
+
+Installed /home/long/ros2_ws/build/my_mapper
+running symlink_data
+creating /home/long/ros2_ws/install/my_mapper/share/ament_index
+creating /home/long/ros2_ws/install/my_mapper/share/ament_index/resource_index
+creating /home/long/ros2_ws/install/my_mapper/share/ament_index/resource_index/packages
+symbolically linking /home/long/ros2_ws/build/my_mapper/resource/my_mapper -> /home/long/ros2_ws/install/my_mapper/share/ament_index/resource_index/packages
+symbolically linking /home/long/ros2_ws/build/my_mapper/package.xml -> /home/long/ros2_ws/install/my_mapper/share/my_mapper
